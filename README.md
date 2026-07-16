@@ -26,7 +26,7 @@ Soy **Juanma Sosa**, Developer con enfoque **Senior**, con más de **+5 años de
 - ⚡ Especializado en **Power Platform**: **Power Apps**, **Power Automate** y **Copilot Studio + AI**.
 - 🤖 Integro **Inteligencia Artificial** en soluciones reales de negocio y automatización.
 - 🧠 Persona **lógica, analítica y en constante actualización**.
-- 📚 Partidario de dominar los **fundamentos lógicos y teóricos** de todo lo que aprendo, para garantizar la **máxima calidad práctica** en cada proyecto.
+- ⚡ + 📚 Partidario combinar velocidad en tiempo de entrega + dominar los **fundamentos lógicos y teóricos** de todo lo que aprendo, para garantizar la **máxima calidad práctica en tiempo récord** en cada proyecto.
 
 ---
 
